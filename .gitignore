@@ -1,0 +1,21 @@
+# 构建产物
+build/
+out/
+.vs/
+*.user
+*.suo
+*.VC.db
+*.opendb
+*.pdb
+*.ilk
+*.obj
+*.log
+
+# 运行时产物
+cache/
+logs/
+selftest_tmp/
+*.lti
+analysis.bin
+*.tmp
+__pycache__/
